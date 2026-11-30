@@ -1,13 +1,11 @@
 {
-  "id": "v1.5.0-2026-11-28",
-  "version": "1.5.0",
-  "date": "2026-11-28",
-  "title": "Actualización JBanca Pro v1.5.0 — Venta Multi-Lotería, Multi-Horario y Seguridad Avanzada",
+  "id": "v1.6.0-2026-11-30",
+  "version": "1.6.0",
+  "date": "2026-11-30",
+  "title": "Actualización JBanca Pro v1.6.0 — Granja Millonaria (01-38) e Historial Automático de Resultados",
   "items": [
-    "Selección múltiple de loterías y horarios (Modo Normal): marca varias loterías y varios sorteos al mismo tiempo para jugar el mismo número en todas las combinaciones con un solo clic.",
-    "Modo Demo / Vista Previa: prueba el sistema completo antes de activar una licencia definitiva, con tickets identificados como prueba y límite controlado.",
-    "Bloqueo de seguridad por hora incorrecta: protege la taquilla deteniendo las ventas automáticamente si el reloj o la fecha de la computadora están desconfigurados.",
-    "Filtro oficial de resultados en tiempo real: valida que los sorteos correspondan a la hora oficial de Venezuela para evitar resultados adelantados."
+    "Granja Millonaria actualizada del 01 al 38: se eliminan 0 y 00 y se incorporan 37 Mariposa y 38 Conejo según la tabla oficial.",
+    "Sincronización automática de resultados de días anteriores: si la taquilla estuvo apagada ayer o días previos, el sistema descarga automáticamente el historial al consultar resultados o pagar un ticket ganador sin carga manual."
   ],
   "urgent": false
 }
