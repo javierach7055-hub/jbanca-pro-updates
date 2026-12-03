@@ -1,12 +1,11 @@
 {
-  "id": "v1.6.0-2026-11-30",
-  "version": "1.6.0",
-  "date": "2026-11-30",
-  "title": "Actualización JBanca Pro v1.6.0 — Granja Millonaria (01-38) e Historial Automático de Resultados",
+  "id": "v1.7.0-2026-12-03",
+  "version": "1.7.0",
+  "date": "2026-12-03",
+  "title": "Actualización JBanca Pro v1.7.0 — Tabla Oficial Fruita Gana y Novedades Instantáneas",
   "items": [
-    "Granja Millonaria actualizada del 01 al 38: se eliminan 0 y 00 y se incorporan 37 Mariposa y 38 Conejo según la tabla oficial.",
-    "Sincronización automática de resultados de días anteriores: si la taquilla estuvo apagada ayer o días previos, el sistema descarga automáticamente el historial al consultar resultados o pagar un ticket ganador sin carga manual."
+    "Tabla oficial de Fruita Gana actualizada (0 Guanábana y 00 Níspero hasta 36 Kiwi): corregido el orden completo de las 38 figuras e íconos según el afiche oficial de la Lotería del Táchira.",
+    "Actualización instantánea de novedades: optimizada la consulta de notificaciones para mostrar los avisos nuevos al momento sin retrasos de caché."
   ],
   "urgent": false
 }
-
