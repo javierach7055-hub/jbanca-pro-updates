@@ -1,10 +1,13 @@
 {
-  "id": "v1.7.1-2026-12-08",
-  "version": "1.7.1",
+  "id": "v1.7.2-2026-12-08",
+  "version": "1.7.2",
   "date": "2026-12-08",
-  "title": "Actualización JBanca Pro v1.7.1 — Arranque Estabilizado en Equipos Lentos",
+  "title": "Actualización JBanca Pro v1.7.2 — Teclas Rápidas F1–F10, Calculadora y Cierre Limpio",
   "items": [
-    "Optimización de inicio automático: añadida pantalla de espera y reintento inteligente al abrir el sistema para evitar errores de conexión en computadoras de arranque lento."
+    "Teclas rápidas F1 a F10 y Escape en toda la taquilla: controla modos de juego (F1), teclado rápido (F2), ventas (F3), resultados (F4), pagos (F5), anulaciones (F6), configuración (F7), repetir último ticket (F8), calculadora (F9) y sellado/impresión (F10) sin soltar el teclado.",
+    "Acceso directo a la Calculadora de Windows (Calc [F9]): botón rápido en la barra superior que abre la calculadora nativa del sistema al instante.",
+    "Cierre limpio de procesos e instancia única: evita ventanas duplicadas y cierra completamente el servidor interno al salir del programa sin dejar procesos en segundo plano.",
+    "Recuperación automática de base de datos ante apagones: protección reforzada contra cortes bruscos de energía e inicio estabilizado en equipos lentos."
   ],
   "urgent": false
 }
