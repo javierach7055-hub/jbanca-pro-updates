@@ -1,11 +1,10 @@
 {
-  "id": "v1.7.0-2026-12-03",
-  "version": "1.7.0",
-  "date": "2026-12-03",
-  "title": "Actualización JBanca Pro v1.7.0 — Tabla Oficial Fruita Gana y Novedades Instantáneas",
+  "id": "v1.7.1-2026-12-08",
+  "version": "1.7.1",
+  "date": "2026-12-08",
+  "title": "Actualización JBanca Pro v1.7.1 — Arranque Estabilizado en Equipos Lentos",
   "items": [
-    "Tabla oficial de Fruita Gana actualizada (0 Guanábana y 00 Níspero hasta 36 Kiwi): corregido el orden completo de las 38 figuras e íconos según el afiche oficial de la Lotería del Táchira.",
-    "Actualización instantánea de novedades: optimizada la consulta de notificaciones para mostrar los avisos nuevos al momento sin retrasos de caché."
+    "Optimización de inicio automático: añadida pantalla de espera y reintento inteligente al abrir el sistema para evitar errores de conexión en computadoras de arranque lento."
   ],
   "urgent": false
 }
