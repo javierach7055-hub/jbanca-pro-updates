@@ -1,10 +1,11 @@
 {
-  "id": "v1.8.1-2026-12-21",
-  "version": "1.8.1",
+  "id": "v1.8.2-2026-12-21",
+  "version": "1.8.2",
   "date": "2026-12-21",
-  "title": "Actualización JBanca Pro v1.8.1 — Separador de Miles con Punto, Barra Limpia y Logo Oficial",
+  "title": "Actualización JBanca Pro v1.8.2 — Separador de Miles, Calculadora de Vuelto y Barra Limpia",
   "items": [
     "Separador de miles con punto (1.000, 10.000, 100.000): nueva opción activable en Configuración > Impresión y Ticket para mostrar puntos de mil tanto en pantalla como en los tickets impresos.",
+    "Calculadora de vuelto optimizada en taquilla: se activa automáticamente al cargar jugadas, formatea el monto recibido con puntos de mil y muestra el vuelto exacto en una línea clara e independiente.",
     "Barra superior más limpia y organizada: agrupadas las opciones secundarias (Configuración, Calculadora, Tema y Cerrar Sesión) en un menú desplegable para mayor comodidad en cualquier pantalla.",
     "Nueva identidad visual con el logo oficial de JBanca Pro."
   ],
